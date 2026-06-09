@@ -1,0 +1,7 @@
+Buenos días. El día 15 de marzo de 2026, la empresa Global Services recibió una solicitud de atención al cliente enviada por Laura Martínez desde Madrid, España.
+
+En el mensaje, la clienta informó que había realizado un pago de 350 euros por un servicio digital, pero no recibió la confirmación en su correo electrónico laura.martinez@email.com. También indicó que podía ser contactada al teléfono 612345789 durante el horario de oficina.
+
+El equipo de soporte revisó el caso y detectó que la solicitud estaba relacionada con un error en el sistema de facturación. Gracias al uso de inteligencia artificial, procesamiento de lenguaje natural y reconocimiento automático de voz, la empresa pudo transcribir el audio, identificar los datos principales, traducir el contenido al inglés y generar una respuesta hablada para el cliente.
+
+Este tipo de solución permite mejorar la eficiencia operativa, reducir errores manuales y ofrecer una experiencia más rápida y clara a los usuarios.
